@@ -1,7 +1,6 @@
 """Independent regressions for meaning-preserving Humanize behavior.
 
 The corpus reference edits are illustrative, not an automated quality oracle.
-Author: Luke Steuber
 """
 
 import dataclasses
