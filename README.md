@@ -3,8 +3,6 @@
 Humanize edits prose for clarity, flow, and the writer's voice. It preserves
 facts, uncertainty, attribution, code, and citations. Good prose can stay as it is.
 
-[![Installation guide](https://img.shields.io/badge/Install-Get_started-2563eb?style=flat-square)](#install) [![MIT code license](https://img.shields.io/badge/Code-MIT-181717?style=flat-square)](LICENSE) [![Actually Useful AI collection](https://img.shields.io/badge/Actually_Useful_AI-Collection-181717?style=flat-square)](https://github.com/actually-useful-ai)
-
 Use it to improve a README, clarify product copy, tighten release notes, or match
 a supplied writing sample. The agent performs the editorial pass. An optional
 local Python scanner points out contextual patterns without changing files.
@@ -135,7 +133,6 @@ percentage is claimed.
 
 ## Related
 
-- [Craft](https://github.com/actually-useful-ai/craft)
 - [Team](https://github.com/actually-useful-ai/team)
 - [Intentional UX](https://github.com/actually-useful-ai/intentional-ux)
 - [Accessibility Devkit](https://github.com/actually-useful-ai/accessibility-devkit)

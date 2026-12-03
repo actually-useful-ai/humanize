@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Contextual English prose diagnostics. Author: Luke Steuber.
+"""Contextual English prose diagnostics.
 
 The scanner never writes target files. All semantic editing belongs to the
 agent workflow. Offsets are zero-based Unicode code points, end-exclusive;

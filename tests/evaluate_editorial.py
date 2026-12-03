@@ -5,8 +5,6 @@ Without candidates, validate the corpus. With a JSON object mapping case IDs to
 edited text, report missing cases and literal-preservation failures. A passing
 result still needs independent review of meaning, clarity, voice, and restraint.
 The illustrative reference edits are never required as exact expected output.
-
-Author: Luke Steuber
 """
 
 import argparse
